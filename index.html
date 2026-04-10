@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1{
+            background-color: blue; 
+            width: 200px;
+            height: 200px;
+            border-radius: 0%;
+            transition: background-color ;
+
+          
+        }
+        .box1:hover{
+            background-color: red;
+
+
+        }
+        .box2{
+            background-color: blue; 
+            width: 200px;
+            height: 200px;
+            border-radius: 0%;
+            transition: width, height;
+
+          
+        }
+        .box2:hover{
+            width: 100px;
+            height: 100px;
+        }
+        .box3{
+            background-color: blue; 
+            width: 200px;
+            height: 200px;
+            border-radius: 0%;
+            transition: background-color, width, height ;
+            transition-duration: 500ms;
+            transition-delay: 1s;
+          
+        }
+        .box3:hover{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+
+        }
+        .box4{
+            background-color: blue; 
+            width: 200px;
+            height: 200px;
+            border-radius: 0%;
+            transition: background-color, width, height ;
+            transition-duration: 500ms;
+            transition-delay: 1s;
+          
+        }
+        .box4:hover{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+
+        }
+
+        .box{
+            background-color: blue; 
+            width: 200px;
+            height: 200px;
+            border-radius: 0%;
+            transition: background-color, width, height, transform, border-radius ;
+            transition-duration: 500ms;
+            transition-delay: 1s;
+            transition-timing-function: linear;
+          
+        }
+        .box:hover{
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            transform: rotate(180deg);
+            border-radius: 50%;
+            
+
+        }
+    </style>
+</head>
+<body>
+    <h2>Створили блок + зміна кольору:</h2>
+    <div class="box1"></div>
+    <h2>Змінюється розмір:</h2>
+    <div class="box2"></div>
+    <h2>Змінюється колір і розмір + є тривалість переходу:</h2>
+    <div class="box3"></div>
+    <h2>Є затримка:</h2>
+    <div class="box4"></div>
+    <h2>Кілька змін одночасно + бонус:</h2>
+    <div class="box"></div>
+</body>
+</html>
